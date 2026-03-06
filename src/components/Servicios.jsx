@@ -40,20 +40,22 @@ export default function Servicios() {
                 i === 0 ? "ring-2 ring-brand-gold" : ""
               }`}
             >
-              <div
-                className={`inline-flex items-center justify-center w-14 h-14 rounded-xl mb-6 ${
-                  i === 0
-                    ? "bg-brand-gold/20 text-brand-gold"
-                    : "bg-brand-dark/10 text-brand-dark"
-                }`}
-              >
-                {i === 0 ? <ShieldIcon /> : <FamilyIcon />}
+              <div className="flex flex-col items-start gap-3 mb-6">
+                <div
+                  className={`inline-flex items-center justify-center w-14 h-14 rounded-xl ${
+                    i === 0
+                      ? "bg-brand-gold/20 text-brand-gold"
+                      : "bg-brand-dark/10 text-brand-dark"
+                  }`}
+                >
+                  {i === 0 ? <ShieldIcon /> : <FamilyIcon />}
+                </div>
+                {i === 0 && (
+                  <span className="inline-block bg-brand-gold text-[#1a1a1a] text-xs font-bold px-3 py-1 rounded-full">
+                    SERVICIO DESTACADO
+                  </span>
+                )}
               </div>
-              {i === 0 && (
-                <span className="inline-block bg-brand-gold text-[#1a1a1a] text-xs font-bold px-3 py-1 rounded-full mb-4">
-                  SERVICIO DESTACADO
-                </span>
-              )}
               <h3 className="font-display text-2xl font-bold text-[#1a1a1a] mb-3">
                 {service.title}
               </h3>
